@@ -2,3 +2,5 @@
 
 - はじめてのWiki
 - はじめての編集
+
+[Githubのwikiを使ってみよう！](https://qiita.com/developer-kikikaikai/items/cf7394a6ebaedca63c2b)
