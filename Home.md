@@ -1,4 +1,4 @@
-Welcome to the test wiki!
+# Welcome to the test wiki!
 
-はじめてのWiki
-はじめての編集
+- はじめてのWiki
+- はじめての編集
